@@ -66,7 +66,7 @@
 % ---------------------------------------------------------------- Title
 \thispagestyle{fancy}
 {%
-{\footnotesize\color{muted}\MakeUppercase{Market data report} $\cdot$ 03 December 2026}\par\vspace{0.6em}
+{\footnotesize\color{muted}\MakeUppercase{Market data report} $\cdot$ 04 December 2026}\par\vspace{0.6em}
 {\fontsize{22}{26}\selectfont\bfseries\color{ink} Vanguard Total World Stock ETF (VT)\par}\vspace{0.3em}
 {\large\color{muted} Price analysis since inception, 26 Jun 2008 -- 03 Dec 2026\par}\vspace{0.2em}
 {\small\color{muted} Cédric Masset $\cdot$ 4,639 trading days $\cdot$ Yahoo Finance data, validated against Vanguard\par}
@@ -250,7 +250,7 @@ $\mu$ (\% per day) & 0.0847 & 0.0110 \\
 $\omega$ & 0.0201 & 0.0042 \\
 $\alpha$ & 0.1359 & 0.0135 \\
 $\beta$ & 0.8576 & 0.0126 \\
-$\nu$ (degrees of freedom) & 6.0578 & 0.5342 \\
+$\nu$ (degrees of freedom) & 6.0577 & 0.5342 \\
 \bottomrule
 \end{tabularx}
 \end{table}
@@ -274,16 +274,16 @@ The model $\sigma_t^2 = \omega + \alpha\,\varepsilon_{t-1}^2 + \beta\,\sigma_{t-
 \midrule
 5\% & Historical (250 days) & 5.27\% & 218 / 207 & 0.432 & $<$ 0.001 & $<$ 0.001 \\
 5\% & Normal (250 days) & 5.29\% & 219 / 207 & 0.392 & $<$ 0.001 & $<$ 0.001 \\
-5\% & GARCH(1,1)-t & 5.32\% & 220 / 207 & 0.355 & 0.926 & 0.649 \\
+5\% & GARCH(1,1)-t & 5.27\% & 218 / 207 & 0.432 & 0.448 & 0.551 \\
 1\% & Historical (250 days) & 1.40\% & 58 / 41 & 0.014 & $<$ 0.001 & $<$ 0.001 \\
 1\% & Normal (250 days) & 2.42\% & 100 / 41 & $<$ 0.001 & $<$ 0.001 & $<$ 0.001 \\
-1\% & GARCH(1,1)-t & 1.30\% & 54 / 41 & 0.060 & 0.005 & 0.004 \\
+1\% & GARCH(1,1)-t & 1.28\% & 53 / 41 & 0.082 & 0.005 & 0.004 \\
 \bottomrule
 \end{tabularx}
 \end{table}
 \note{One-day VaR on daily log returns, forecasts from 23 Jun 2010 to 03 Dec 2026 (4,138 days), each using only information available the day before. Historical and normal VaR use a 250-day rolling window. GARCH parameters are re-estimated at the start of each calendar year on all prior data, and the conditional variance is updated daily. Kupiec: unconditional coverage; Christoffersen: independence; CC: conditional coverage (joint).}
 
-Rolling historical and normal VaR react slowly to changes in volatility. Their breach rates at 5\% are close to the target, but the breaches cluster in turbulent periods, so the independence test of \citet{christoffersen1998} rejects them decisively. At 1\%, both also fail the unconditional coverage test of \citet{kupiec1995}: 1.40\% and 2.42\% of breaches instead of 1\%. The GARCH(1,1)-$t$ forecasts, from a model estimated with a zero mean, pass both tests at 5\% (breach rate 5.32\%; $p$-values 0.355 and 0.926). At 1\%, their breach rate of 1.30\% is acceptable ($p = 0.060$), but extreme losses still arrive in clusters ($p = 0.005$ for independence). A symmetric $t$ distribution cannot reproduce the negative skewness of large losses; a skewed distribution or an extreme-value model would be the natural next step.
+Rolling historical and normal VaR react slowly to changes in volatility. Their breach rates at 5\% are close to the target, but the breaches cluster in turbulent periods, so the independence test of \citet{christoffersen1998} rejects them decisively. At 1\%, both also fail the unconditional coverage test of \citet{kupiec1995}: 1.40\% and 2.42\% of breaches instead of 1\%. The GARCH(1,1)-$t$ forecasts, from a model estimated with a zero mean, pass both tests at 5\% (breach rate 5.27\%; $p$-values 0.432 and 0.448). At 1\%, their breach rate of 1.28\% is acceptable ($p = 0.082$), but extreme losses still arrive in clusters ($p = 0.005$ for independence). A symmetric $t$ distribution cannot reproduce the negative skewness of large losses; a skewed distribution or an extreme-value model would be the natural next step.
 
 \begin{table}[H]
 \small
@@ -292,16 +292,16 @@ Rolling historical and normal VaR react slowly to changes in volatility. Their b
 \toprule
 \textbf{Level} & \textbf{Mean specification} & \textbf{Breach rate} & \textbf{Breaches / exp.} & \textbf{Kupiec} & \textbf{Christoff.} & \textbf{CC} \\
 \midrule
-5\% & Zero mean, estimated as such (main) & 5.32\% & 220 / 207 & 0.355 & 0.926 & 0.649 \\
-5\% & ML mean kept & 6.09\% & 252 / 207 & 0.002 & 0.861 & 0.008 \\
-5\% & ML parameters, mean set to zero afterwards & 5.34\% & 221 / 207 & 0.320 & 0.802 & 0.591 \\
-1\% & Zero mean, estimated as such (main) & 1.30\% & 54 / 41 & 0.060 & 0.005 & 0.004 \\
-1\% & ML mean kept & 1.50\% & 62 / 41 & 0.003 & 0.016 & $<$ 0.001 \\
+5\% & Zero mean, estimated as such (main) & 5.27\% & 218 / 207 & 0.432 & 0.448 & 0.551 \\
+5\% & ML mean kept & 6.11\% & 253 / 207 & 0.001 & 0.887 & 0.006 \\
+5\% & ML parameters, mean set to zero afterwards & 5.36\% & 222 / 207 & 0.287 & 0.979 & 0.567 \\
+1\% & Zero mean, estimated as such (main) & 1.28\% & 53 / 41 & 0.082 & 0.005 & 0.004 \\
+1\% & ML mean kept & 1.47\% & 61 / 41 & 0.004 & 0.014 & $<$ 0.001 \\
 1\% & ML parameters, mean set to zero afterwards & 1.28\% & 53 / 41 & 0.082 & 0.005 & 0.004 \\
 \bottomrule
 \end{tabularx}
 \end{table}
-The specification of the conditional mean matters. With a symmetric Student-$t$ distribution, the maximum-likelihood location estimate (0.085\% a day) lies well above the sample mean (0.033\%), because negative skewness pulls the mean below the centre of the distribution. Keeping that estimate shifts the VaR upwards and raises the breach rates to 6.09\% and 1.50\%, which the coverage tests reject. The main specification therefore estimates the model with the mean fixed at zero, the usual convention at a one-day horizon. Setting the mean to zero only after estimation gives almost the same breaches, so the conclusion rests on the treatment of the mean, not on how it is imposed.
+The specification of the conditional mean matters. With a symmetric Student-$t$ distribution, the maximum-likelihood location estimate (0.085\% a day) lies well above the sample mean (0.033\%), because negative skewness pulls the mean below the centre of the distribution. Keeping that estimate shifts the VaR upwards and raises the breach rates to 6.11\% and 1.47\%, which the coverage tests reject. The main specification therefore estimates the model with the mean fixed at zero, the usual convention at a one-day horizon. Setting the mean to zero only after estimation gives almost the same breaches, so the conclusion rests on the treatment of the mean, not on how it is imposed.
 
 \keep{16}\subsection{Variance forecasts: out-of-sample comparison}
 \begin{table}[H]
@@ -313,16 +313,16 @@ The specification of the conditional mean matters. With a symmetric Student-$t$ 
 \midrule
 1 day & Historical variance (250 days) & 1.100 & 20.7 & 3 & 3.90 & $<$ 0.001 \\
 1 day & EWMA ($\lambda = 0.94$) & 0.832 & 17.5 & 2 & -- & -- \\
-1 day & GARCH(1,1)-$t$ & 0.805 & 16.2 & 1 & $-$2.36 & 0.018 \\
+1 day & GARCH(1,1)-$t$ & 0.807 & 16.3 & 1 & $-$2.12 & 0.034 \\
 \midrule{}21 days & Historical variance (250 days) & 4.319 & 2,834.7 & 3 & 1.84 & 0.066 \\
 21 days & EWMA ($\lambda = 0.94$) & 4.139 & 2,929.7 & 2 & -- & -- \\
-21 days & GARCH(1,1)-$t$ & 4.060 & 3,308.1 & 1 & $-$1.59 & 0.111 \\
+21 days & GARCH(1,1)-$t$ & 4.067 & 3,327.3 & 1 & $-$1.43 & 0.151 \\
 \bottomrule
 \end{tabularx}
 \end{table}
 \note{Variances in squared percent. Proxy: squared daily return (1 day) and realised variance, the sum of the next 21 squared daily returns (21 days). GARCH: zero-mean model re-estimated each year, multi-step forecasts from its persistence and long-run variance; EWMA and historical variance are held flat over the horizon. Rank by QLIKE. Diebold--Mariano statistics use a Newey--West variance (5 and 25 lags); a negative value favours the model over EWMA.}
 
-A good VaR backtest does not show that a model forecasts variance well, so the three variance forecasts are also compared directly, out of sample, over the same period. QLIKE, $\log h_t + \hat\sigma_t^2/h_t$, and the mean squared error are both robust to noise in the variance proxy \citep{patton2011}; QLIKE penalises under-prediction of risk more heavily and is less dominated by a few extreme days. By QLIKE, GARCH ranks first at both horizons, but the Diebold--Mariano test \citep{diebold1995} against EWMA gives $p = 0.018$ at one day and $p = 0.111$ at 21 days: the improvement over a model with a single fixed parameter is not statistically significant. At one day, EWMA clearly beats the equally weighted 250-day variance ($p$ $<$ 0.001), and GARCH has a lower loss still. By MSE, the ranking changes at 21 days (the 250-day historical variance first), because squared errors are dominated by the few crisis months. The richer model helps describe volatility, but its forecasting advantage is modest.
+A good VaR backtest does not show that a model forecasts variance well, so the three variance forecasts are also compared directly, out of sample, over the same period. QLIKE, $\log h_t + \hat\sigma_t^2/h_t$, and the mean squared error are both robust to noise in the variance proxy \citep{patton2011}; QLIKE penalises under-prediction of risk more heavily and is less dominated by a few extreme days. By QLIKE, GARCH ranks first at both horizons, but the Diebold--Mariano test \citep{diebold1995} against EWMA gives $p = 0.034$ at one day and $p = 0.151$ at 21 days: the improvement over a model with a single fixed parameter is not statistically significant. At one day, EWMA clearly beats the equally weighted 250-day variance ($p$ $<$ 0.001), and GARCH has a lower loss still. By MSE, the ranking changes at 21 days (the 250-day historical variance first), because squared errors are dominated by the few crisis months. The richer model helps describe volatility, but its forecasting advantage is modest.
 
 % ---------------------------------------------------------------- 3
 \keep{24}
@@ -749,14 +749,14 @@ The dollar depreciated against the franc, costing an unhedged Swiss investor abo
 \toprule
  & \textbf{In USD} & \textbf{In CHF} \\
 \midrule
-One-day 5\% VaR, GARCH(1,1)-t: breaches / expected (Kupiec $p$) & 220 / 207 (0.355) & 202 / 207 (0.726) \\
-One-day 1\% VaR, GARCH(1,1)-t: breaches / expected (Kupiec $p$) & 54 / 41 (0.060) & 57 / 41 (0.021) \\
+One-day 5\% VaR, GARCH(1,1)-t: breaches / expected (Kupiec $p$) & 218 / 207 (0.432) & 201 / 207 (0.672) \\
+One-day 1\% VaR, GARCH(1,1)-t: breaches / expected (Kupiec $p$) & 53 / 41 (0.082) & 57 / 41 (0.021) \\
 Probability of loss over 1 / 5 / 10 years: historical windows & 22\% / 0\% / 0\% & 23\% / 0\% / 0\% \\
 Probability of loss over 1 / 5 / 10 years: block bootstrap & 24\% / 11\% / 5\% & 24\% / 10\% / 4\% \\
 \bottomrule
 \end{tabularx}
 \end{table}
-The VaR backtest and the probability of loss are repeated on the total return in CHF, with the same methods. At the 1\% level, the GARCH(1,1)-t forecast has 57 breaches in CHF against 54 in USD (about 41 expected); the Kupiec test rejects correct coverage in CHF but not in USD. Part of the difference may come from Yahoo's USD/CHF and VT closes being taken at different times of day, which adds noise to daily CHF returns; the model is otherwise estimated exactly as in USD. Over one to ten years, the bootstrap probability of loss differs by at most 1.4 percentage point between the two currencies: the weaker dollar lowered the CHF return, but CHF returns were also less volatile.
+The VaR backtest and the probability of loss are repeated on the total return in CHF, with the same methods. At the 1\% level, the GARCH(1,1)-t forecast has 57 breaches in CHF against 53 in USD (about 41 expected); the Kupiec test rejects correct coverage in CHF but not in USD. Part of the difference may come from Yahoo's USD/CHF and VT closes being taken at different times of day, which adds noise to daily CHF returns; the model is otherwise estimated exactly as in USD. Over one to ten years, the bootstrap probability of loss differs by at most 1.4 percentage point between the two currencies: the weaker dollar lowered the CHF return, but CHF returns were also less volatile.
 
 % ---------------------------------------------------------------- 6
 \keep{24}
