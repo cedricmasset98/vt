@@ -66,10 +66,10 @@
 % ---------------------------------------------------------------- Title
 \thispagestyle{fancy}
 {%
-{\footnotesize\color{muted}\MakeUppercase{Market data report} $\cdot$ 11 December 2026}\par\vspace{0.6em}
+{\footnotesize\color{muted}\MakeUppercase{Market data report} $\cdot$ 12 December 2026}\par\vspace{0.6em}
 {\fontsize{22}{26}\selectfont\bfseries\color{ink} Vanguard Total World Stock ETF (VT)\par}\vspace{0.3em}
-{\large\color{muted} Price analysis since inception, 26 Jun 2008 -- 10 Dec 2026\par}\vspace{0.2em}
-{\small\color{muted} Cédric Masset $\cdot$ 4,644 trading days $\cdot$ Yahoo Finance data, validated against Vanguard\par}
+{\large\color{muted} Price analysis since inception, 26 Jun 2008 -- 11 Dec 2026\par}\vspace{0.2em}
+{\small\color{muted} Cédric Masset $\cdot$ 4,645 trading days $\cdot$ Yahoo Finance data, validated against Vanguard\par}
 }
 \vspace{0.4em}
 
@@ -81,16 +81,16 @@
 \toprule
 \textbf{Metric} & \textbf{Value} \\
 \midrule
-Price at inception $\rightarrow$ latest price & USD 49.58 $\rightarrow$ 146.00 \\
-Cumulative return (price / total return) & 194\% / 332\% \\
+Price at inception $\rightarrow$ latest price & USD 49.58 $\rightarrow$ 146.11 \\
+Cumulative return (price / total return) & 195\% / 332\% \\
 Annualised return (price / total return) & 6.0\% / 8.3\% \\
-Annualised total return in CHF & 7.2\% \\
+Annualised total return in CHF & 7.3\% \\
 Annualised volatility (monthly returns; daily $\times\sqrt{252}$ in brackets) & 16.5\% (20.5\%) \\
 Sharpe ratio, 95\% confidence interval (average risk-free rate 1.4\%) & 0.48 [$-$0.00, 0.96] \\
 Sortino ratio & 0.70 \\
 Maximum drawdown (total return) & $-$50.3\% (trough on 09 Mar 2009) \\
 Calmar ratio & 0.16 \\
-Kelly exposure with borrowing spread, in-sample (block-bootstrap 95\% interval) & 1.70x [0.14x, 4.24x] \\
+Kelly exposure with borrowing spread, in-sample (block-bootstrap 95\% interval) & 1.70x [0.18x, 4.27x] \\
 Probability of loss over 1 / 5 / 10 years: historical windows & 22\% / 0\% / 0\% \\
 Probability of loss over 1 / 5 / 10 years: block bootstrap & 25\% / 12\% / 6\% \\
 \bottomrule
@@ -102,10 +102,10 @@ Probability of loss over 1 / 5 / 10 years: block bootstrap & 25\% / 12\% / 6\% \
   \item Over 18.5 years, VT returned 8.3\% a year with dividends reinvested, of which roughly 2.2\% a year came from dividends. These figures match Vanguard's published market-price returns to within 0.01 percentage point.
   \item Measured on monthly returns, annualised volatility is 16.5\%; scaling daily volatility by $\sqrt{252}$ gives 20.5\% because daily returns are negatively autocorrelated. The maximum drawdown was $-$50\% during the global financial crisis.
   \item The Sharpe ratio of 0.48 has a 95\% confidence interval of [$-$0.00, 0.96]: eighteen years of data are barely enough to distinguish it from zero.
-  \item Daily returns have fat tails (kurtosis 15.9) and strongly persistent volatility (GARCH persistence 0.994, half-life of about 109 trading days). Out of sample, a GARCH(1,1)-$t$ model gives the best variance forecasts by the QLIKE criterion, but its edge over a simple EWMA is not statistically significant. It passes the 5\% VaR backtest, unlike rolling historical and normal VaR, whose breaches cluster.
+  \item Daily returns have fat tails (kurtosis 15.9) and strongly persistent volatility (GARCH persistence 0.994, half-life of about 108 trading days). Out of sample, a GARCH(1,1)-$t$ model gives the best variance forecasts by the QLIKE criterion, but its edge over a simple EWMA is not statistically significant. It passes the 5\% VaR backtest, unlike rolling historical and normal VaR, whose breaches cluster.
   \item After correcting for multiple testing, the only rejection of the random walk is a small negative autocorrelation of daily returns ($-$0.106), not detectable at weekly and monthly frequencies. No calendar effect is detected, and moving-average timing rules underperformed buy and hold whatever the window and execution lag.
-  \item In hindsight, a Kelly exposure of about 1.70x would have maximised growth after borrowing costs, but its 95\% bootstrap interval runs from 0.14x to 4.24x and a real-time estimate did not beat buy and hold. Leverage raised the drawdown of 2008--2009 from 50\% to 80\% at 2x, and the compounding gap cost 4.2\% a year at that exposure.
-  \item For a Swiss franc investor, the weaker dollar cut the annualised return by 1.1\% (7.2\% in CHF), before taxes.
+  \item In hindsight, a Kelly exposure of about 1.70x would have maximised growth after borrowing costs, but its 95\% bootstrap interval runs from 0.18x to 4.27x and a real-time estimate did not beat buy and hold. Leverage raised the drawdown of 2008--2009 from 50\% to 80\% at 2x, and the compounding gap cost 4.2\% a year at that exposure.
+  \item For a Swiss franc investor, the weaker dollar cut the annualised return by 1.0\% (7.3\% in CHF), before taxes.
 \end{itemize}
 
 \clearpage
@@ -140,7 +140,7 @@ Probability of loss over 1 / 5 / 10 years: block bootstrap & 25\% / 12\% / 6\% \
 \toprule
 \textbf{Frequency} & \textbf{Observations} & \textbf{Annualised volatility} \\
 \midrule
-Daily & 4,643 & 20.5\% \\
+Daily & 4,644 & 20.5\% \\
 Weekly & 963 & 18.4\% \\
 Monthly & 222 & 16.5\% \\
 Quarterly & 74 & 17.9\% \\
@@ -190,7 +190,7 @@ With the first 20 daily autocorrelations, the bracket equals 0.71 for $q = 21$: 
 2008--2012 & 1.9\% & 22.8\% & 0.19 & [$-$0.74, 1.12] & 0.26 & $-$50.3\% \\
 2013--2017 & 11.1\% & 10.0\% & 1.07 & [0.15, 1.99] & 1.88 & $-$19.8\% \\
 2018--2022 & 5.3\% & 17.9\% & 0.31 & [$-$0.59, 1.20] & 0.44 & $-$34.2\% \\
-2023--2026 & 16.3\% & 12.3\% & 0.92 & [$-$0.06, 1.90] & 1.69 & $-$16.5\% \\
+2023--2026 & 16.3\% & 12.3\% & 0.92 & [$-$0.05, 1.90] & 1.69 & $-$16.5\% \\
 \midrule{}Full period & 8.3\% & 16.5\% & 0.48 & [$-$0.00, 0.96] & 0.70 & $-$50.3\% \\
 \bottomrule
 \end{tabularx}
@@ -222,14 +222,14 @@ Kurtosis & 15.91 & 3 & $\infty$ \\
 Degrees of freedom $\nu$ & -- & $\infty$ & 2.49 \\
 Days beyond $\pm 4$ standard deviations & 45 & 0.29 & 43.3 \\
 1\% quantile of daily returns & $-$3.84\% & $-$2.96\% & $-$3.66\% \\
-AIC (lower is a better fit) & -- & $-$27,226 & $-$28,953 \\
-Jarque--Bera statistic & 32,289 ($p$ $<$ 0.001) & -- & -- \\
+AIC (lower is a better fit) & -- & $-$27,233 & $-$28,961 \\
+Jarque--Bera statistic & 32,313 ($p$ $<$ 0.001) & -- & -- \\
 Worst day & $-$12.1\% (15 Oct 2008) & -- & -- \\
 Best day & +13.5\% (13 Oct 2008) & -- & -- \\
 \bottomrule
 \end{tabularx}
 \end{table}
-The tails are far fatter than those of a normal distribution: 45 days moved by more than four standard deviations, whereas a normal distribution would predict 0.3 over the period. The negative skewness means that large declines are more pronounced than large gains. Part of this excess kurtosis reflects time-varying volatility: returns are closer to normal once scaled by their conditional volatility, as the GARCH estimates below show. A Student-$t$ distribution fitted by maximum likelihood has $\nu = 2.5$ degrees of freedom. It reproduces both the sharp peak and the fat tails: its AIC is lower than the normal's by 1,727, and it predicts 43.3 days beyond four standard deviations, against 45 observed. With $\nu < 4$, its theoretical kurtosis is infinite. The GARCH model below finds $\nu = 6.0$ for the shocks scaled by their conditional volatility: much of the unconditional fat-tailedness comes from volatility clustering rather than from the shocks themselves. Being symmetric, the fitted $t$ cannot capture the negative skewness: it still slightly understates the left tail (1\% quantile $-$3.66\% against $-$3.84\% observed).
+The tails are far fatter than those of a normal distribution: 45 days moved by more than four standard deviations, whereas a normal distribution would predict 0.3 over the period. The negative skewness means that large declines are more pronounced than large gains. Part of this excess kurtosis reflects time-varying volatility: returns are closer to normal once scaled by their conditional volatility, as the GARCH estimates below show. A Student-$t$ distribution fitted by maximum likelihood has $\nu = 2.5$ degrees of freedom. It reproduces both the sharp peak and the fat tails: its AIC is lower than the normal's by 1,728, and it predicts 43.3 days beyond four standard deviations, against 45 observed. With $\nu < 4$, its theoretical kurtosis is infinite. The GARCH model below finds $\nu = 6.0$ for the shocks scaled by their conditional volatility: much of the unconditional fat-tailedness comes from volatility clustering rather than from the shocks themselves. Being symmetric, the fitted $t$ cannot capture the negative skewness: it still slightly understates the left tail (1\% quantile $-$3.66\% against $-$3.84\% observed).
 
 \keep{16}\subsection{Volatility clustering and GARCH estimates}
 \begin{figure}[H]
@@ -237,7 +237,7 @@ The tails are far fatter than those of a normal distribution: 45 days moved by m
 \includegraphics[width=\linewidth]{acf.pdf}
 \caption{Autocorrelation of daily log returns and squared log returns, lags 1 to 20, with the 95\% band under independence.}
 \end{figure}
-Returns show little autocorrelation beyond the first lag (Ljung--Box with 10 lags: $Q = 90.3$). Squared returns, by contrast, are strongly and persistently autocorrelated ($Q = 4,296$, $p < 0.001$): a large move tends to be followed by further large moves of either sign.
+Returns show little autocorrelation beyond the first lag (Ljung--Box with 10 lags: $Q = 90.3$). Squared returns, by contrast, are strongly and persistently autocorrelated ($Q = 4,297$, $p < 0.001$): a large move tends to be followed by further large moves of either sign.
 
 \begin{table}[H]
 \small
@@ -247,16 +247,16 @@ Returns show little autocorrelation beyond the first lag (Ljung--Box with 10 lag
 \textbf{Parameter} & \textbf{Estimate} & \textbf{Standard error} \\
 \midrule
 $\mu$ (\% per day) & 0.0844 & 0.0110 \\
-$\omega$ & 0.0199 & 0.0041 \\
-$\alpha$ & 0.1354 & 0.0134 \\
+$\omega$ & 0.0200 & 0.0041 \\
+$\alpha$ & 0.1352 & 0.0134 \\
 $\beta$ & 0.8583 & 0.0125 \\
-$\nu$ (degrees of freedom) & 6.0459 & 0.5322 \\
+$\nu$ (degrees of freedom) & 6.0416 & 0.5316 \\
 \bottomrule
 \end{tabularx}
 \end{table}
 \note{Standard errors from the inverse of the numerical Hessian of the log-likelihood.}
 
-The model $\sigma_t^2 = \omega + \alpha\,\varepsilon_{t-1}^2 + \beta\,\sigma_{t-1}^2$ with standardised Student-$t$ innovations is estimated by maximum likelihood on daily log returns in percent \citep{bollerslev1986}. Persistence $\alpha + \beta = 0.994$ implies that a volatility shock loses half its effect after about 109 trading days. The estimated $\nu = 6.0$ confirms that, even after accounting for volatility clustering, daily shocks have fatter tails than the normal distribution. The implied long-run volatility, 28.2\%, uses daily scaling and is therefore comparable with the daily-scaled figure in Section~1.
+The model $\sigma_t^2 = \omega + \alpha\,\varepsilon_{t-1}^2 + \beta\,\sigma_{t-1}^2$ with standardised Student-$t$ innovations is estimated by maximum likelihood on daily log returns in percent \citep{bollerslev1986}. Persistence $\alpha + \beta = 0.994$ implies that a volatility shock loses half its effect after about 108 trading days. The estimated $\nu = 6.0$ confirms that, even after accounting for volatility clustering, daily shocks have fatter tails than the normal distribution. The implied long-run volatility, 28.0\%, uses daily scaling and is therefore comparable with the daily-scaled figure in Section~1.
 
 \keep{16}\subsection{Value at Risk: out-of-sample backtest}
 \begin{figure}[H]
@@ -267,23 +267,23 @@ The model $\sigma_t^2 = \omega + \alpha\,\varepsilon_{t-1}^2 + \beta\,\sigma_{t-
 
 \begin{table}[H]
 \small
-\caption{Backtest of one-day VaR forecasts (4,143 days from 23 Jun 2010); $p$-values of the coverage tests.}
+\caption{Backtest of one-day VaR forecasts (4,144 days from 23 Jun 2010); $p$-values of the coverage tests.}
 \begin{tabularx}{\linewidth}{l L r r r r r}
 \toprule
 \textbf{Level} & \textbf{Method} & \textbf{Breach rate} & \textbf{Breaches / expected} & \textbf{Kupiec} & \textbf{Christoff.} & \textbf{CC} \\
 \midrule
-5\% & Historical (250 days) & 5.29\% & 219 / 207 & 0.402 & $<$ 0.001 & $<$ 0.001 \\
-5\% & Normal (250 days) & 5.31\% & 220 / 207 & 0.364 & $<$ 0.001 & $<$ 0.001 \\
-5\% & GARCH(1,1)-t & 5.29\% & 219 / 207 & 0.402 & 0.455 & 0.533 \\
+5\% & Historical (250 days) & 5.28\% & 219 / 207 & 0.404 & $<$ 0.001 & $<$ 0.001 \\
+5\% & Normal (250 days) & 5.31\% & 220 / 207 & 0.366 & $<$ 0.001 & $<$ 0.001 \\
+5\% & GARCH(1,1)-t & 5.28\% & 219 / 207 & 0.404 & 0.465 & 0.541 \\
 1\% & Historical (250 days) & 1.42\% & 59 / 41 & 0.010 & $<$ 0.001 & $<$ 0.001 \\
 1\% & Normal (250 days) & 2.44\% & 101 / 41 & $<$ 0.001 & $<$ 0.001 & $<$ 0.001 \\
-1\% & GARCH(1,1)-t & 1.28\% & 53 / 41 & 0.083 & 0.005 & 0.004 \\
+1\% & GARCH(1,1)-t & 1.28\% & 53 / 41 & 0.084 & 0.005 & 0.004 \\
 \bottomrule
 \end{tabularx}
 \end{table}
-\note{One-day VaR on daily log returns, forecasts from 23 Jun 2010 to 10 Dec 2026 (4,143 days), each using only information available the day before. Historical and normal VaR use a 250-day rolling window. GARCH parameters are re-estimated at the start of each calendar year on all prior data, and the conditional variance is updated daily. Kupiec: unconditional coverage; Christoffersen: independence; CC: conditional coverage (joint).}
+\note{One-day VaR on daily log returns, forecasts from 23 Jun 2010 to 11 Dec 2026 (4,144 days), each using only information available the day before. Historical and normal VaR use a 250-day rolling window. GARCH parameters are re-estimated at the start of each calendar year on all prior data, and the conditional variance is updated daily. Kupiec: unconditional coverage; Christoffersen: independence; CC: conditional coverage (joint).}
 
-Rolling historical and normal VaR react slowly to changes in volatility. Their breach rates at 5\% are close to the target, but the breaches cluster in turbulent periods, so the independence test of \citet{christoffersen1998} rejects them decisively. At 1\%, both also fail the unconditional coverage test of \citet{kupiec1995}: 1.42\% and 2.44\% of breaches instead of 1\%. The GARCH(1,1)-$t$ forecasts, from a model estimated with a zero mean, pass both tests at 5\% (breach rate 5.29\%; $p$-values 0.402 and 0.455). At 1\%, their breach rate of 1.28\% is acceptable ($p = 0.083$), but extreme losses still arrive in clusters ($p = 0.005$ for independence). A symmetric $t$ distribution cannot reproduce the negative skewness of large losses; a skewed distribution or an extreme-value model would be the natural next step.
+Rolling historical and normal VaR react slowly to changes in volatility. Their breach rates at 5\% are close to the target, but the breaches cluster in turbulent periods, so the independence test of \citet{christoffersen1998} rejects them decisively. At 1\%, both also fail the unconditional coverage test of \citet{kupiec1995}: 1.42\% and 2.44\% of breaches instead of 1\%. The GARCH(1,1)-$t$ forecasts, from a model estimated with a zero mean, pass both tests at 5\% (breach rate 5.28\%; $p$-values 0.404 and 0.465). At 1\%, their breach rate of 1.28\% is acceptable ($p = 0.084$), but extreme losses still arrive in clusters ($p = 0.005$ for independence). A symmetric $t$ distribution cannot reproduce the negative skewness of large losses; a skewed distribution or an extreme-value model would be the natural next step.
 
 \begin{table}[H]
 \small
@@ -292,12 +292,12 @@ Rolling historical and normal VaR react slowly to changes in volatility. Their b
 \toprule
 \textbf{Level} & \textbf{Mean specification} & \textbf{Breach rate} & \textbf{Breaches / exp.} & \textbf{Kupiec} & \textbf{Christoff.} & \textbf{CC} \\
 \midrule
-5\% & Zero mean, estimated as such (main) & 5.29\% & 219 / 207 & 0.402 & 0.455 & 0.533 \\
-5\% & ML mean kept & 6.13\% & 254 / 207 & 0.001 & 0.896 & 0.005 \\
-5\% & ML parameters, mean set to zero afterwards & 5.38\% & 223 / 207 & 0.264 & 0.988 & 0.536 \\
-1\% & Zero mean, estimated as such (main) & 1.28\% & 53 / 41 & 0.083 & 0.005 & 0.004 \\
+5\% & Zero mean, estimated as such (main) & 5.28\% & 219 / 207 & 0.404 & 0.465 & 0.541 \\
+5\% & ML mean kept & 6.13\% & 254 / 207 & 0.001 & 0.908 & 0.005 \\
+5\% & ML parameters, mean set to zero afterwards & 5.38\% & 223 / 207 & 0.266 & 0.999 & 0.538 \\
+1\% & Zero mean, estimated as such (main) & 1.28\% & 53 / 41 & 0.084 & 0.005 & 0.004 \\
 1\% & ML mean kept & 1.47\% & 61 / 41 & 0.004 & 0.014 & $<$ 0.001 \\
-1\% & ML parameters, mean set to zero afterwards & 1.28\% & 53 / 41 & 0.083 & 0.005 & 0.004 \\
+1\% & ML parameters, mean set to zero afterwards & 1.28\% & 53 / 41 & 0.084 & 0.005 & 0.004 \\
 \bottomrule
 \end{tabularx}
 \end{table}
@@ -311,12 +311,12 @@ The specification of the conditional mean matters. With a symmetric Student-$t$ 
 \toprule
 \textbf{Horizon} & \textbf{Model} & \textbf{QLIKE} & \textbf{MSE} & \textbf{Rank} & \textbf{DM stat.} & \textbf{$p$-value} \\
 \midrule
-1 day & Historical variance (250 days) & 1.102 & 20.7 & 3 & 3.90 & $<$ 0.001 \\
+1 day & Historical variance (250 days) & 1.102 & 20.6 & 3 & 3.90 & $<$ 0.001 \\
 1 day & EWMA ($\lambda = 0.94$) & 0.833 & 17.5 & 2 & -- & -- \\
 1 day & GARCH(1,1)-$t$ & 0.809 & 16.2 & 1 & $-$2.10 & 0.036 \\
-\midrule{}21 days & Historical variance (250 days) & 4.321 & 2,833.2 & 3 & 1.85 & 0.065 \\
-21 days & EWMA ($\lambda = 0.94$) & 4.141 & 2,927.3 & 2 & -- & -- \\
-21 days & GARCH(1,1)-$t$ & 4.069 & 3,323.9 & 1 & $-$1.44 & 0.149 \\
+\midrule{}21 days & Historical variance (250 days) & 4.322 & 2,832.9 & 3 & 1.85 & 0.064 \\
+21 days & EWMA ($\lambda = 0.94$) & 4.141 & 2,926.7 & 2 & -- & -- \\
+21 days & GARCH(1,1)-$t$ & 4.069 & 3,323.1 & 1 & $-$1.44 & 0.149 \\
 \bottomrule
 \end{tabularx}
 \end{table}
@@ -336,9 +336,9 @@ A good VaR backtest does not show that a model forecasts variance well, so the t
 \toprule
 \textbf{Frequency} & \textbf{Obs.} & \textbf{$\hat\rho_1$} & \textbf{Naive $t$} & \textbf{Robust $z$} & \textbf{$p$-value} & \textbf{Holm $p$} \\
 \midrule
-Daily & 4,643 & $-$0.106 & $-$7.23 & $-$3.02 & 0.003 & 0.025 \\
+Daily & 4,644 & $-$0.106 & $-$7.23 & $-$3.02 & 0.003 & 0.025 \\
 Weekly & 963 & $-$0.034 & $-$1.06 & $-$0.50 & 0.615 & 1.000 \\
-Monthly & 222 & 0.037 & 0.56 & 0.37 & 0.709 & 1.000 \\
+Monthly & 222 & 0.037 & 0.56 & 0.37 & 0.710 & 1.000 \\
 \bottomrule
 \end{tabularx}
 \end{table}
@@ -360,10 +360,10 @@ A ratio below 1 signals mean reversion, a ratio above 1 persistence. Following \
 \toprule
 \textbf{Horizon $q$ (days)} & \textbf{$VR(q)$} & \textbf{$z^*(q)$} & \textbf{$p$-value} & \textbf{Holm $p$} & \textbf{Conclusion (Holm)} \\
 \midrule
-2 & 0.894 & $-$3.03 & 0.002 & 0.025 & mean reversion \\
-5 & 0.829 & $-$2.12 & 0.034 & 0.272 & not rejected \\
-10 & 0.773 & $-$1.85 & 0.064 & 0.446 & not rejected \\
-20 & 0.756 & $-$1.42 & 0.156 & 0.937 & not rejected \\
+2 & 0.894 & $-$3.01 & 0.003 & 0.025 & mean reversion \\
+5 & 0.829 & $-$2.12 & 0.034 & 0.275 & not rejected \\
+10 & 0.773 & $-$1.85 & 0.064 & 0.447 & not rejected \\
+20 & 0.756 & $-$1.42 & 0.157 & 0.940 & not rejected \\
 \bottomrule
 \end{tabularx}
 \end{table}
@@ -383,7 +383,7 @@ A ratio below 1 signals mean reversion, a ratio above 1 persistence. Following \
 \textbf{Test} & \textbf{Result} & \textbf{$p$-value} & \textbf{Holm $p$} \\
 \midrule
 Equal mean returns across weekdays (ANOVA) & $F = 0.41$ & 0.805 & 1.000 \\
-January effect: January vs other months (Welch) & 0.38\% vs 0.81\% per month & 0.737 & 1.000 \\
+January effect: January vs other months (Welch) & 0.38\% vs 0.81\% per month & 0.736 & 1.000 \\
 ``Sell in May'': Nov--Apr vs May--Oct, per half-year (18 and 18 half-years) & 7.1\% vs 4.7\% & 0.483 & 1.000 \\
 \bottomrule
 \end{tabularx}
@@ -411,7 +411,7 @@ Annualised return & 11.0\% & 6.0\% \\
 Volatility & 14.7\% & 11.2\% \\
 Sharpe ratio & 0.68 [0.19, 1.17] & 0.45 [$-$0.02, 0.92] \\
 Maximum drawdown & $-$34.2\% & $-$22.5\% \\
-Final value of USD 10{,}000 & USD 61,716 & USD 27,884 \\
+Final value of USD 10{,}000 & USD 61,763 & USD 27,888 \\
 \bottomrule
 \end{tabularx}
 \end{table}
@@ -434,7 +434,7 @@ Final value of USD 10{,}000 & USD 61,716 & USD 27,884 \\
 \end{table}
 \note{Rule: the position earning the return of day $t$ is decided with prices up to the close of day $t-1$, so no future information is used. The main case assumes the trade is executed at that same close (a market-on-close order placed just before the close); the delayed case executes one session later. Out of the market, the rule earns the T-bill rate; each switch costs 0.10\%. All windows are compared over the same period, starting 24 Jun 2009, the first day on which a 250-day average is available.}
 
-Every window underperformed buy and hold, by 4.9\% to 7.4\% a year, while reducing the maximum drawdown. For the 200-day rule, a circular block bootstrap (2,000 replications, 63-day blocks) gives a 95\% confidence interval of [$-$0.0\%, 10.2\%] for the annual return gap ($p = 0.057$): the underperformance is borderline significant. The sample starts in mid-2009, after the financial-crisis crash that such rules are designed to avoid, which works against them; a longer index history would be needed for a fair assessment. Late and repeated signals (``whipsaws'') are costly in a market that recovers quickly. Delaying execution by one session changes the results by up to 2.2\% a year, in both directions: the ranking of windows is fragile, but the underperformance against buy and hold is not.
+Every window underperformed buy and hold, by 4.9\% to 7.4\% a year, while reducing the maximum drawdown. For the 200-day rule, a circular block bootstrap (2,000 replications, 63-day blocks) gives a 95\% confidence interval of [$-$0.1\%, 10.0\%] for the annual return gap ($p = 0.060$): the underperformance is borderline significant. The sample starts in mid-2009, after the financial-crisis crash that such rules are designed to avoid, which works against them; a longer index history would be needed for a fair assessment. Late and repeated signals (``whipsaws'') are costly in a market that recovers quickly. Delaying execution by one session changes the results by up to 2.2\% a year, in both directions: the ranking of windows is fragile, but the underperformance against buy and hold is not.
 
 % ---------------------------------------------------------------- 4
 \keep{24}
@@ -472,7 +472,7 @@ These figures are fragile. The Monte Carlo error is negligible (about 0.2 percen
 \toprule
 \textbf{Block} & \textbf{1 year} & \textbf{5 years} & \textbf{10 years} \\
 \midrule
-1 (i.i.d.) & 31\% & 14\% & 6.7\% \\
+1 (i.i.d.) & 31\% & 14\% & 6.6\% \\
 6 & 26\% & 15\% & 7.8\% \\
 12 (main) & 26\% & 12\% & 5.7\% \\
 24 & 25\% & 9\% & 3.2\% \\
@@ -508,7 +508,7 @@ Because VT was launched just before the 2008 crash, ``since inception'' figures 
 \includegraphics[width=\linewidth]{best_days.pdf}
 \caption{Final value of USD 10{,}000 invested at inception, with and without the best trading days.}
 \end{figure}
-Missing the 10 best days out of 4,643 cuts the annualised return from 8.3\% to 3.6\%. The reverse exercise is just as striking: avoiding the 10 worst days would have lifted the final value to USD 105,774. 7 of the 10 best days fall within two weeks of one of the 10 worst. They occur in the same crisis periods: avoiding the worst days without missing the best would require perfect timing.
+Missing the 10 best days out of 4,644 cuts the annualised return from 8.3\% to 3.7\%. The reverse exercise is just as striking: avoiding the 10 worst days would have lifted the final value to USD 105,854. 7 of the 10 best days fall within two weeks of one of the 10 worst. They occur in the same crisis periods: avoiding the worst days without missing the best would require perfect timing.
 
 \keep{16}\subsection{Monthly savings plan and lump-sum investing}
 \begin{figure}[H]
@@ -516,7 +516,7 @@ Missing the 10 best days out of 4,643 cuts the annualised return from 8.3\% to 3
 \includegraphics[width=\linewidth]{savings.pdf}
 \caption{Left: value of a USD 500 monthly plan vs amount paid in. Right: lump sum minus 12-month averaging, value gap after 12 months, by starting month.}
 \end{figure}
-Investing USD 500 at the end of every month since inception (222 contributions, USD 111,000 in total) would be worth USD 319,347 today, an internal rate of return of 10.5\% a year, above the 8.3\% of a single investment at inception because most of the money was invested after the 2008--2009 crash.
+Investing USD 500 at the end of every month since inception (222 contributions, USD 111,000 in total) would be worth USD 319,588 today, an internal rate of return of 10.5\% a year, above the 8.3\% of a single investment at inception because most of the money was invested after the 2008--2009 crash.
 
 Across the 211 possible monthly starting points, investing a sum all at once beat spreading it over 12 months (with the uninvested cash earning the T-bill rate) in 73\% of cases, with an average advantage of 4.6\% after 12 months. Because the market rises most of the time, waiting costs money on average; averaging in mainly limits the regret of investing just before a decline. The starting points overlap, so this frequency is descriptive rather than a precise probability.
 
@@ -589,18 +589,18 @@ With daily rebalancing, the variance that governs compounding is the variance of
 \toprule
 \textbf{Strategy} & \textbf{$L$} & \textbf{CAGR} & \textbf{Vol.} & \textbf{Sharpe} & \textbf{Max.\ DD} & \textbf{Final (USD)} & \textbf{Margin days} \\
 \midrule
-VT buy and hold & 1.00x & 8.3\% & 16.5\% & 0.48 & $-$50.3\% & 43,211 & 0 \\
-VT 2x & 2.00x & 9.0\% & 33.4\% & 0.39 & $-$80.1\% & 49,127 & 0 \\
-Quarter Kelly & 0.43x & 4.8\% & 7.0\% & 0.50 & $-$23.7\% & 23,761 & 0 \\
-Half Kelly & 0.85x & 7.5\% & 14.0\% & 0.48 & $-$44.1\% & 37,934 & 0 \\
-Full Kelly & 1.70x & 9.3\% & 28.4\% & 0.41 & $-$73.3\% & 51,464 & 0 \\
-Kelly capped at 1.5x & 1.50x & 9.2\% & 24.9\% & 0.43 & $-$67.7\% & 50,975 & 0 \\
-VT 3x & 3.00x & 5.0\% & 50.3\% & 0.34 & $-$93.6\% & 24,498 & 2 \\
-VT 4x & 4.00x & $-$3.6\% & 67.0\% & 0.31 & $-$98.4\% & 5,129 & 2154 \\
+VT buy and hold & 1.00x & 8.3\% & 16.5\% & 0.48 & $-$50.3\% & 43,244 & 0 \\
+VT 2x & 2.00x & 9.0\% & 33.4\% & 0.39 & $-$80.1\% & 49,190 & 0 \\
+Quarter Kelly & 0.43x & 4.8\% & 7.0\% & 0.51 & $-$23.7\% & 23,776 & 0 \\
+Half Kelly & 0.85x & 7.5\% & 14.0\% & 0.48 & $-$44.1\% & 37,972 & 0 \\
+Full Kelly & 1.70x & 9.3\% & 28.4\% & 0.41 & $-$73.4\% & 51,520 & 0 \\
+Kelly capped at 1.5x & 1.50x & 9.2\% & 24.9\% & 0.43 & $-$67.7\% & 51,027 & 0 \\
+VT 3x & 3.00x & 5.0\% & 50.3\% & 0.34 & $-$93.6\% & 24,542 & 2 \\
+VT 4x & 4.00x & $-$3.5\% & 67.0\% & 0.31 & $-$98.4\% & 5,141 & 2154 \\
 \bottomrule
 \end{tabularx}
 \end{table}
-Leverage raised the historical CAGR only up to a point. Full Kelly (1.70x) and 2x ended with about 51k and 49k against 43k for buy and hold, a gain of roughly 1.0\% a year, bought with maximum drawdowns of $-$73\% and $-$80\% instead of $-$50\%. Their Sharpe ratios are lower than buy and hold, not higher: leverage financed above the cash rate scales risk more than excess return. At 3x, the CAGR drops to 5.0\%, and at 4x to $-$3.6\% with a $-$98\% drawdown: beyond the optimum, more leverage lowers long-run growth. Quarter and half Kelly give up most of the growth gain but cut drawdowns sharply, the usual argument for fractional Kelly. The four objectives that appear in this table, log growth, Sharpe ratio, maximum drawdown and terminal wealth in one realised path, are different and point to different exposures.
+Leverage raised the historical CAGR only up to a point. Full Kelly (1.70x) and 2x ended with about 52k and 49k against 43k for buy and hold, a gain of roughly 1.0\% a year, bought with maximum drawdowns of $-$73\% and $-$80\% instead of $-$50\%. Their Sharpe ratios are lower than buy and hold, not higher: leverage financed above the cash rate scales risk more than excess return. At 3x, the CAGR drops to 5.0\%, and at 4x to $-$3.5\% with a $-$98\% drawdown: beyond the optimum, more leverage lowers long-run growth. Quarter and half Kelly give up most of the growth gain but cut drawdowns sharply, the usual argument for fractional Kelly. The four objectives that appear in this table, log growth, Sharpe ratio, maximum drawdown and terminal wealth in one realised path, are different and point to different exposures.
 
 The simulation is frictionless in one important respect: it assumes the target exposure can always be restored at the close. In practice, a US margin account is limited by Regulation T to an initial loan of 50\% of the purchase price (2x), and FINRA Rule 4210 requires equity of at least 25\% of the position's value, with many brokers demanding more. The last column counts the days on which equity fell below 25\% of assets before rebalancing, a proxy for a margin call. A 3x position, which starts with 33\% equity, breaches the threshold on 2 days (15 Oct 2008, 16 Mar 2020), when VT fell by more than 11\% in a single session; a 4x position starts at the 25\% limit and breaches it on almost every down day. A forced sale at such moments would lock in the loss and break the constant-leverage path assumed here.
 
@@ -634,7 +634,7 @@ Over the full sample, VT's arithmetic mean return was 10.0\% a year, but its log
 \includegraphics[width=\linewidth]{kelly_drag.pdf}
 \caption{Historical simulation: a frictionless 2x daily-reset position financed at the T-bill rate, its geometrically scaled reference and VT (top); cumulative exact compounding gap and its approximation (bottom). Shaded: September 2008 to March 2009 and February to April 2020.}
 \end{figure}
-The gap is path-dependent. If VT gains 10\% and then loses 9.09\%, it is back where it started; a daily-reset 2x position gains 20\% and then loses 18.18\%, ending 1.8\% lower ($1.2 \times 0.8182 = 0.982$). Over the sample, the exact gap at 2x reached -0.784 in log terms (approximation -0.772), so the frictionless 2x position ended at USD 65,773 against USD 143,996 for the geometric reference. Most of the gap accumulated in the 2008--2009 and 2020 crises, when daily variance was highest. The reference is a decomposition device, not an investable strategy. Compared with another common benchmark, twice the cumulative simple return of VT (USD 76,423), the daily-reset position also ended lower in this sample, but that comparison has no fixed sign: in a steady trend with low volatility, daily resetting compounds gains and can beat the simple multiple.
+The gap is path-dependent. If VT gains 10\% and then loses 9.09\%, it is back where it started; a daily-reset 2x position gains 20\% and then loses 18.18\%, ending 1.8\% lower ($1.2 \times 0.8182 = 0.982$). Over the sample, the exact gap at 2x reached -0.784 in log terms (approximation -0.772), so the frictionless 2x position ended at USD 65,861 against USD 144,189 for the geometric reference. Most of the gap accumulated in the 2008--2009 and 2020 crises, when daily variance was highest. The reference is a decomposition device, not an investable strategy. Compared with another common benchmark, twice the cumulative simple return of VT (USD 76,488), the daily-reset position also ended lower in this sample, but that comparison has no fixed sign: in a steady trend with low volatility, daily resetting compounds gains and can beat the simple multiple.
 
 \paragraph{Growth as a function of leverage.} Figure~\ref{fig:kgrowth} plots the model growth curve and the growth actually realised by each constant exposure. The curves are concave: below the optimum, more leverage adds growth; beyond it, the quadratic penalty dominates and growth falls, turning negative around 4x. The realised curve follows the model closely because both use the same sample, which is precisely why its maximum is not a guide to the future. The shaded band shows how far the model curve moves when $\mu$ is set to either end of its 95\% confidence interval: the uncertainty grows with $L$, and at 2x the band is 37 percentage points of annual growth wide.
 
@@ -645,7 +645,7 @@ The gap is path-dependent. If VT gains 10\% and then loses 9.09\%, it is back wh
 \label{fig:kgrowth}
 \end{figure}
 
-\paragraph{Estimation uncertainty.} Kelly leverage inherits the imprecision of the expected return. With $\hat\mu - r_f = 8.6\%$ estimated with a standard error of 4.8\%, the approximate standard error of $L^*$ is $1/(\sigma\sqrt{T}) \approx 1.14$. The block bootstrap confirms it: with 21-day blocks, the 95\% interval runs from 0.14x to 4.59x, the probability that the true optimum is below 1x is 15\%, and the results hardly depend on the block length. Table~\ref{tab:ksens} shows that plausible changes to the expected return, the variance or the period move the estimate by about one unit of leverage or more: an excess return of 3\% instead of the historical 8.6\% gives 0.72x; the GARCH long-run variance gives 1.09x; and the five-year sub-periods range from 0.69x to 6.99x.
+\paragraph{Estimation uncertainty.} Kelly leverage inherits the imprecision of the expected return. With $\hat\mu - r_f = 8.6\%$ estimated with a standard error of 4.8\%, the approximate standard error of $L^*$ is $1/(\sigma\sqrt{T}) \approx 1.14$. The block bootstrap confirms it: with 21-day blocks, the 95\% interval runs from 0.18x to 4.63x, the probability that the true optimum is below 1x is 14\%, and the results hardly depend on the block length. Table~\ref{tab:ksens} shows that plausible changes to the expected return, the variance or the period move the estimate by about one unit of leverage or more: an excess return of 3\% instead of the historical 8.6\% gives 0.72x; the GARCH long-run variance gives 1.10x; and the five-year sub-periods range from 0.69x to 6.99x.
 
 \begin{table}[H]
 \small
@@ -654,10 +654,10 @@ The gap is path-dependent. If VT gains 10\% and then loses 9.09\%, it is back wh
 \toprule
 \textbf{Block length} & \textbf{Median} & \textbf{95\% interval} & \textbf{P($L^*<1$)} & \textbf{P($L^*>2$)} \\
 \midrule
-1 (i.i.d.) & 2.04x & [$-$0.12x, 4.31x] & 17\% & 51\% \\
-21 days & 2.11x & [0.14x, 4.59x] & 15\% & 55\% \\
-63 days & 2.10x & [0.12x, 4.92x] & 15\% & 53\% \\
-252 days & 2.16x & [0.19x, 5.16x] & 17\% & 55\% \\
+1 (i.i.d.) & 2.04x & [$-$0.17x, 4.39x] & 18\% & 51\% \\
+21 days & 2.13x & [0.18x, 4.63x] & 14\% & 55\% \\
+63 days & 2.11x & [0.11x, 4.87x] & 16\% & 54\% \\
+252 days & 2.15x & [0.18x, 5.21x] & 16\% & 54\% \\
 \bottomrule
 \end{tabularx}
 \end{table}
@@ -675,7 +675,7 @@ Expected excess return & Excess return 5\% & 1.19x \\
 Expected excess return & Excess return 3\% & 0.72x \\
 \midrule{}Variance estimate & Daily returns, $\sigma = 20.5\%$ & 2.06x \\
 Variance estimate & Monthly returns, $\sigma = 16.5\%$ & 3.16x \\
-Variance estimate & GARCH long run, $\sigma = 28.2\%$ & 1.09x \\
+Variance estimate & GARCH long run, $\sigma = 28.0\%$ & 1.10x \\
 \midrule{}Borrowing spread & 0.0\% & 2.06x \\
 Borrowing spread & 0.5\% & 1.94x \\
 Borrowing spread & 1.5\% & 1.70x \\
@@ -683,7 +683,7 @@ Borrowing spread & 3.0\% & 1.35x \\
 \midrule{}Sub-period & 2008--2012 & 0.69x \\
 Sub-period & 2013--2017 & 6.99x \\
 Sub-period & 2018--2022 & 1.42x \\
-Sub-period & 2023--2026 & 5.49x \\
+Sub-period & 2023--2026 & 5.50x \\
 \bottomrule
 \end{tabularx}
 \end{table}
@@ -704,11 +704,11 @@ Sub-period & 2023--2026 & 5.49x \\
 \toprule
 \textbf{Strategy} & \textbf{$L$: mean (range)} & \textbf{CAGR} & \textbf{Vol.} & \textbf{Sharpe} & \textbf{Max.\ DD} & \textbf{Final (USD)} \\
 \midrule
-VT buy and hold & 1.00x & 9.6\% & 14.4\% & 0.59 & $-$34.2\% & 40,990 \\
-VT 2x & 2.00x & 12.8\% & 29.1\% & 0.51 & $-$59.6\% & 64,390 \\
-Full-sample Kelly, 1.70x (hindsight) & 1.70x & 12.2\% & 24.7\% & 0.53 & $-$53.0\% & 59,230 \\
-Estimated full Kelly (real time) & 1.25x (0.03x--1.86x) & 8.7\% & 18.2\% & 0.46 & $-$44.0\% & 36,040 \\
-Estimated half Kelly (real time) & 0.63x (0.01x--0.93x) & 6.0\% & 9.0\% & 0.51 & $-$24.0\% & 24,470 \\
+VT buy and hold & 1.00x & 9.6\% & 14.4\% & 0.60 & $-$34.2\% & 41,021 \\
+VT 2x & 2.00x & 12.8\% & 29.1\% & 0.51 & $-$59.6\% & 64,472 \\
+Full-sample Kelly, 1.70x (hindsight) & 1.70x & 12.2\% & 24.7\% & 0.53 & $-$53.0\% & 59,311 \\
+Estimated full Kelly (real time) & 1.25x (0.03x--1.86x) & 8.7\% & 18.2\% & 0.46 & $-$44.0\% & 36,082 \\
+Estimated half Kelly (real time) & 0.63x (0.01x--0.93x) & 6.0\% & 9.0\% & 0.51 & $-$24.0\% & 24,486 \\
 \bottomrule
 \end{tabularx}
 \end{table}
@@ -731,16 +731,16 @@ Estimated half Kelly (real time) & 0.63x (0.01x--0.93x) & 6.0\% & 9.0\% & 0.51 &
 \toprule
  & \textbf{In USD} & \textbf{In CHF} \\
 \midrule
-Annualised total return & 8.3\% & 7.2\% \\
+Annualised total return & 8.3\% & 7.3\% \\
 Annualised volatility (monthly returns) & 16.5\% & 14.9\% \\
-USD/CHF over the period & -- & 1.0237 $\rightarrow$ 0.8534 ($-$1.0\% a year) \\
-Correlation of VT with USD/CHF (weekly / daily) & -- & $-$0.23 / $-$0.05 \\
+USD/CHF over the period & -- & 1.0237 $\rightarrow$ 0.8651 ($-$0.9\% a year) \\
+Correlation of VT with USD/CHF (weekly / daily) & -- & $-$0.24 / $-$0.05 \\
 Risk-free rate (average) & T-bill, 1.4\% & SARON, $-$0.1\% \\
-Sharpe ratio, 95\% confidence interval & 0.48 [$-$0.00, 0.96] & 0.55 [0.06, 1.03] \\
+Sharpe ratio, 95\% confidence interval & 0.48 [$-$0.00, 0.96] & 0.55 [0.07, 1.04] \\
 \bottomrule
 \end{tabularx}
 \end{table}
-The dollar depreciated against the franc, costing an unhedged Swiss investor about 1.1\% of return a year. The weekly correlation between VT and USD/CHF is $-$0.23; the daily correlation, $-$0.05, is biased towards zero because Yahoo's daily currency and ETF closes are taken at different times of day. The dollar tends to strengthen against the franc when equities fall, which cushions part of the losses in CHF. Because VT is a global fund, its true exposure is to a basket of currencies: USD/CHF captures only part of the currency effect. All figures are before Swiss income tax and the 15\% US withholding tax on dividends, which a Swiss resident can usually credit against Swiss tax. Measured against the investor's own risk-free rate, SARON for the franc and the T-bill for the dollar, the Sharpe ratio is 0.55 in CHF against 0.48 in USD. The franc risk-free rate averaged $-$0.1\% over the period, against 1.4\% for the T-bill.
+The dollar depreciated against the franc, costing an unhedged Swiss investor about 1.0\% of return a year. The weekly correlation between VT and USD/CHF is $-$0.24; the daily correlation, $-$0.05, is biased towards zero because Yahoo's daily currency and ETF closes are taken at different times of day. The dollar tends to strengthen against the franc when equities fall, which cushions part of the losses in CHF. Because VT is a global fund, its true exposure is to a basket of currencies: USD/CHF captures only part of the currency effect. All figures are before Swiss income tax and the 15\% US withholding tax on dividends, which a Swiss resident can usually credit against Swiss tax. Measured against the investor's own risk-free rate, SARON for the franc and the T-bill for the dollar, the Sharpe ratio is 0.55 in CHF against 0.48 in USD. The franc risk-free rate averaged $-$0.1\% over the period, against 1.4\% for the T-bill.
 
 \begin{table}[H]
 \small
@@ -749,14 +749,14 @@ The dollar depreciated against the franc, costing an unhedged Swiss investor abo
 \toprule
  & \textbf{In USD} & \textbf{In CHF} \\
 \midrule
-One-day 5\% VaR, GARCH(1,1)-t: breaches / expected (Kupiec $p$) & 219 / 207 (0.402) & 202 / 207 (0.712) \\
-One-day 1\% VaR, GARCH(1,1)-t: breaches / expected (Kupiec $p$) & 53 / 41 (0.083) & 58 / 41 (0.015) \\
+One-day 5\% VaR, GARCH(1,1)-t: breaches / expected (Kupiec $p$) & 219 / 207 (0.404) & 202 / 207 (0.710) \\
+One-day 1\% VaR, GARCH(1,1)-t: breaches / expected (Kupiec $p$) & 53 / 41 (0.084) & 58 / 41 (0.015) \\
 Probability of loss over 1 / 5 / 10 years: historical windows & 22\% / 0\% / 0\% & 23\% / 0\% / 0\% \\
-Probability of loss over 1 / 5 / 10 years: block bootstrap & 25\% / 12\% / 6\% & 25\% / 11\% / 5\% \\
+Probability of loss over 1 / 5 / 10 years: block bootstrap & 25\% / 12\% / 6\% & 25\% / 11\% / 4\% \\
 \bottomrule
 \end{tabularx}
 \end{table}
-The VaR backtest and the probability of loss are repeated on the total return in CHF, with the same methods. At the 1\% level, the GARCH(1,1)-t forecast has 58 breaches in CHF against 53 in USD (about 41 expected); the Kupiec test rejects correct coverage in CHF but not in USD. Part of the difference may come from Yahoo's USD/CHF and VT closes being taken at different times of day, which adds noise to daily CHF returns; the model is otherwise estimated exactly as in USD. Over one to ten years, the bootstrap probability of loss differs by at most 1.3 percentage point between the two currencies: the weaker dollar lowered the CHF return, but CHF returns were also less volatile.
+The VaR backtest and the probability of loss are repeated on the total return in CHF, with the same methods. At the 1\% level, the GARCH(1,1)-t forecast has 58 breaches in CHF against 53 in USD (about 41 expected); the Kupiec test rejects correct coverage in CHF but not in USD. Part of the difference may come from Yahoo's USD/CHF and VT closes being taken at different times of day, which adds noise to daily CHF returns; the model is otherwise estimated exactly as in USD. Over one to ten years, the bootstrap probability of loss differs by at most 1.8 percentage point between the two currencies: the weaker dollar lowered the CHF return, but CHF returns were also less volatile.
 
 % ---------------------------------------------------------------- 6
 \keep{24}
@@ -807,7 +807,7 @@ Leverage illustrates the same point from another angle. Over this sample, a Kell
 On risk, the richer models help to describe volatility, but their forecasting advantage over a simple exponentially weighted average is modest, and every model still underestimates how extreme losses cluster. For long-term investors, the lessons are about horizon and discipline rather than prediction: the probability of loss falls with the holding period but remains uncertain and not negligible, and missing a handful of days in the middle of a crisis is as costly as suffering the worst of it.
 
 \section*{Data, methods and reproducibility}
-\note{Source: Yahoo Finance, downloaded with the \texttt{yfinance} library and updated automatically (GitHub repository \url{https://github.com/cedricmasset98/vt}). VT: daily closing prices and prices adjusted for dividends and splits (``Adj Close''). Risk-free rate: 13-week US T-bill (\texttt{\^{}IRX}); in CHF, SARON monthly average from the Swiss National Bank data portal (cube \texttt{zimoma}). Currency: USD/CHF (\texttt{CHF=X}). Annualised returns use calendar time; annualised volatility, Sharpe and Sortino ratios use monthly returns; Sharpe confidence intervals follow \citet{mertens2002} and \citet{opdyke2007}, allowing for skewness and kurtosis. Bootstrap results use the fixed seed 20080626. Data file fingerprint (SHA-256 of \texttt{data/VT.csv}): \texttt{2a7ab7060703564e}. Software: Python 3.13.18, pandas 3.0.5, NumPy 2.5.3, SciPy 1.18.1, Matplotlib 3.11.2. The five numerical checks of Section~\ref{sec:kelly} passed on this run (largest error 1.6e-14); they are also run as \texttt{tests/test\_kelly.py} before each update. These analyses are descriptive and historical; they do not constitute investment advice.}
+\note{Source: Yahoo Finance, downloaded with the \texttt{yfinance} library and updated automatically (GitHub repository \url{https://github.com/cedricmasset98/vt}). VT: daily closing prices and prices adjusted for dividends and splits (``Adj Close''). Risk-free rate: 13-week US T-bill (\texttt{\^{}IRX}); in CHF, SARON monthly average from the Swiss National Bank data portal (cube \texttt{zimoma}). Currency: USD/CHF (\texttt{CHF=X}). Annualised returns use calendar time; annualised volatility, Sharpe and Sortino ratios use monthly returns; Sharpe confidence intervals follow \citet{mertens2002} and \citet{opdyke2007}, allowing for skewness and kurtosis. Bootstrap results use the fixed seed 20080626. Data file fingerprint (SHA-256 of \texttt{data/VT.csv}): \texttt{b4e35a435db2ae9a}. Software: Python 3.13.18, pandas 3.0.5, NumPy 2.5.3, SciPy 1.18.1, Matplotlib 3.11.2. The five numerical checks of Section~\ref{sec:kelly} passed on this run (largest error 1.6e-14); they are also run as \texttt{tests/test\_kelly.py} before each update. These analyses are descriptive and historical; they do not constitute investment advice.}
 
 \begin{thebibliography}{99}
 \footnotesize
